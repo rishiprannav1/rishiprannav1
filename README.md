@@ -1,19 +1,22 @@
 # Rishi Prannav
 
-**AI & machine learning · Software development**
+**Machine learning & software development · Class of 2029**
 
 [**Explore my portfolio**](https://rishiprannav1.github.io/rishiprannav.github.io/) · [Résumé (PDF)](https://rishiprannav1.github.io/rishiprannav.github.io/Rishi-Prannav-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rishi-prannav-b3596a286/) · [Email me](mailto:rishiprannav01@gmail.com)
 
-I’m looking for **machine learning and software engineering internships or early-career roles**. I use Python, React and TypeScript to build machine learning tools and interactive dashboards.
+I led four student project teams across computer vision, engine analysis and health technology. I’m looking for **machine learning and software engineering internships** and early-career roles.
 
-## Latest projects
+[![Project teams led · 4](https://img.shields.io/badge/Project_teams_led-4-2446D8?style=flat)](#project-achievements)
+[![Portfolio · 10 projects](https://img.shields.io/badge/Portfolio-10_projects-12614F?style=flat)](https://rishiprannav1.github.io/rishiprannav.github.io/search/?q=)
 
-I led all four project teams. Our work spans computer vision, engine analysis and health technology.
+## Project achievements
 
-- **[CogniFace](https://rishiprannav1.github.io/rishiprannav.github.io/#cogniface)** — A webcam prototype that matches a face to an enrolled identity and retrieves stored relationships and memories.
-- **[Engine Optimization](https://rishiprannav1.github.io/rishiprannav.github.io/engine/)** — Compare three biodiesel blends with diesel at five loads. In 13 of 14 matched comparisons, combustion reached its midpoint earlier with biodiesel.
-- **[NICU Hypoxia Dashboard](https://github.com/rishiprannav1/NICU_Hypoxia)** — A React and TypeScript prototype that visualizes simulated neonatal vital signs and experimental risk summaries.
-- **[ECG Anomaly Detection](https://rishiprannav1.github.io/rishiprannav.github.io/#ecg)** — A Raspberry Pi 5 team project comparing Random Forest and SVM classifiers on noisy ECG recordings from MIT-BIH.
+| Project | What our team demonstrated |
+| --- | --- |
+| [**CogniFace**](https://rishiprannav1.github.io/rishiprannav.github.io/#cogniface) | Linked **11 enrolled identities** to saved relationships and events using 512-dimensional face embeddings in a local webcam prototype. |
+| [**Engine Optimization**](https://rishiprannav1.github.io/rishiprannav.github.io/engine/) | Found earlier combustion midpoints in **13 of 14** matched comparisons. A load-only model predicted indicated mean effective pressure with lower mean absolute error than the physics-informed model, **0.191 vs. 0.208 bar**. |
+| [**NICU Hypoxia Dashboard**](https://github.com/rishiprannav1/NICU_Hypoxia) | Visualized simulated vital signs in React and TypeScript, with **5-second** updates and separate **60-second** AI summaries. This is a nonclinical simulation. |
+| [**ECG Anomaly Detection**](https://rishiprannav1.github.io/rishiprannav.github.io/#ecg) | Compared **Random Forest and SVM** under signal noise on a Raspberry Pi 5 using recorded beats from MIT-BIH record 208. |
 
 ## Tools I use
 
