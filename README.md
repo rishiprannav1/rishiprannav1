@@ -8,6 +8,8 @@ I’m looking for **machine learning and software engineering internships or ear
 
 ## Latest projects
 
+I led all four project teams. Our work spans computer vision, engine analysis and health technology.
+
 - **[CogniFace](https://rishiprannav1.github.io/rishiprannav.github.io/#cogniface)** — A webcam prototype that matches a face to an enrolled identity and retrieves stored relationships and memories.
 - **[Engine Optimization](https://rishiprannav1.github.io/rishiprannav.github.io/engine/)** — Compare three biodiesel blends with diesel at five loads. In 13 of 14 matched comparisons, combustion reached its midpoint earlier with biodiesel.
 - **[NICU Hypoxia Dashboard](https://github.com/rishiprannav1/NICU_Hypoxia)** — A React and TypeScript prototype that visualizes simulated neonatal vital signs and experimental risk summaries.
@@ -24,7 +26,7 @@ I’m looking for **machine learning and software engineering internships or ear
 ![React](https://img.shields.io/badge/React-144950?style=flat&logo=react&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F0D860?style=flat&logo=javascript&logoColor=222222)
 
-## Interactive projects
+## Interactive demos built with Codex
 
 | Try it | What to explore | Source |
 | --- | --- | --- |
