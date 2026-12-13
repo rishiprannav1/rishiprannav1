@@ -1,6 +1,6 @@
 # Rishi Prannav
 
-**AI & machine learning · Software development · Class of 2029**
+**AI & machine learning · Software development **
 
 I build tools that help people understand what a model does. In [Threshold Lab](https://rishiprannav1.github.io/rishiprannav.github.io/threshold/), you can see how many valid claims get flagged when you lower a fraud detection cutoff. In [Search Lens](https://rishiprannav1.github.io/rishiprannav.github.io/search/), you can see why one project ranks above another.
 
