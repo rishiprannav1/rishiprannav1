@@ -10,17 +10,17 @@ I study **Artificial Intelligence and Data Science** at Amrita Vishwa Vidyapeeth
 
 - **Computer vision and signal processing.** Which patterns are meaningful, and which ones come from noise in a camera or sensor? I like using Python to explore that question and test how well a model holds up when the input changes.
 - **Robotics and embedded systems.** Working with ROS 2 and robotics simulation at Megara Robotics got me interested in how timing and hardware constraints shape the way software behaves.
-- **Data visualization.** I enjoy building interfaces in React and TypeScript that let people explore a result, change an assumption and see what happens.
+- **Machine learning.** I like starting with a simple model and looking at the examples it gets wrong. Those mistakes often tell me more about the data than a single accuracy score.
 
-## Tools I use
+## Skills and tools
 
 ![Python](https://img.shields.io/badge/Python-234B69?style=flat&logo=python&logoColor=white)
+![Machine learning](https://img.shields.io/badge/Machine_learning-2945C4?style=flat)
+![Data analysis](https://img.shields.io/badge/Data_analysis-106553?style=flat)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-98400E?style=flat&logo=scikitlearn&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-332760?style=flat&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-A73139?style=flat&logo=streamlit&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-163438?style=flat&logo=flask&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-235A94?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-144950?style=flat&logo=react&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F0D860?style=flat&logo=javascript&logoColor=222222)
 
 <details>
@@ -32,7 +32,7 @@ I study **Artificial Intelligence and Data Science** at Amrita Vishwa Vidyapeeth
 | --- | --- |
 | [**CogniFace**](https://rishiprannav1.github.io/rishiprannav.github.io/#cogniface) | Linked **11 enrolled identities** to saved relationships and events using 512-dimensional face embeddings in a local webcam prototype. |
 | [**Engine Optimization**](https://rishiprannav1.github.io/rishiprannav.github.io/engine/) | Found earlier combustion midpoints in **13 of 14** matched comparisons. A load-only model predicted indicated mean effective pressure with lower mean absolute error than the physics-informed model, **0.191 vs. 0.208 bar**. |
-| [**NICU Hypoxia Dashboard**](https://github.com/rishiprannav1/NICU_Hypoxia) | Visualized simulated vital signs in React and TypeScript, with **5-second** updates and separate **60-second** AI summaries. This is a nonclinical simulation. |
+| [**NICU Hypoxia Dashboard**](https://github.com/rishiprannav1/NICU_Hypoxia) | The dashboard displays simulated vital signs, with **5-second** updates and separate **60-second** AI summaries. This is a nonclinical simulation. |
 | [**ECG Anomaly Detection**](https://rishiprannav1.github.io/rishiprannav.github.io/#ecg) | Compared **Random Forest and SVM** under signal noise on a Raspberry Pi 5 using recorded beats from MIT-BIH record 208. |
 
 ## Interactive demos built with Codex
