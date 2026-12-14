@@ -1,6 +1,6 @@
 # Rishi Prannav
 
-**Machine learning & software development · Class of 2029**
+**Machine learning & software development**
 
 [**Explore my portfolio**](https://rishiprannav1.github.io/rishiprannav.github.io/) · [Résumé (PDF)](https://rishiprannav1.github.io/rishiprannav.github.io/Rishi-Prannav-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rishi-prannav-b3596a286/) · [Email me](mailto:rishiprannav01@gmail.com)
 
