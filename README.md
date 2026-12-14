@@ -31,10 +31,14 @@ I led four student project teams across computer vision, engine analysis and hea
 
 ## Interactive demos built with Codex
 
+[![Portfolio · 25 automated tests](https://img.shields.io/badge/Portfolio-25_automated_tests-384861?style=flat)](https://github.com/rishiprannav1/rishiprannav.github.io/tree/main/tests)
+
 | Try it | What to explore | Source |
 | --- | --- | --- |
-| [Threshold Lab](https://rishiprannav1.github.io/rishiprannav.github.io/threshold/) | Compare precision, recall and review workload across 1,000 claims using out-of-fold predictions. | [Python pipeline](https://github.com/rishiprannav1/rishiprannav.github.io/blob/main/threshold/evaluate.py) |
-| [Search Lens](https://rishiprannav1.github.io/rishiprannav.github.io/search/) | Search ten projects with BM25 and inspect each word’s contribution to the ranking. | [JavaScript ranker](https://github.com/rishiprannav1/rishiprannav.github.io/blob/main/search/rank.js) |
+| [Threshold Lab](https://rishiprannav1.github.io/rishiprannav.github.io/threshold/#capacity) | Set a review limit. On 1,000 historical claims, a 300-review limit gave a 20% cutoff, 290 reviews and 169 fraud cases caught. | [Python pipeline](https://github.com/rishiprannav1/rishiprannav.github.io/blob/main/threshold/evaluate.py) |
+| [Search Lens](https://rishiprannav1.github.io/rishiprannav.github.io/search/?q=I2C) | Compare I2C with I²C. The same project ranks first for both spellings. The ranking tests cover 12 example queries. | [JavaScript ranker](https://github.com/rishiprannav1/rishiprannav.github.io/blob/main/search/rank.js) |
+
+Run the [search tests](https://github.com/rishiprannav1/rishiprannav.github.io/blob/main/tests/relevance.test.js) and [capacity checks](https://github.com/rishiprannav1/rishiprannav.github.io/blob/main/tests/capacity.test.js) with `node --test tests/*.js` in the portfolio repository. The checks cover every review limit from 0 to 1,000.
 
 [Read the fraud detection case study](https://rishiprannav1.github.io/rishiprannav.github.io/threshold/#case-study)
 
